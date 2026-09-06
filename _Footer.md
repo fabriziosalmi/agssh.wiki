@@ -1,0 +1,1 @@
+agssh · [README](https://github.com/fabriziosalmi/agssh#readme) · [RULES.md](https://github.com/fabriziosalmi/agssh/blob/main/RULES.md) · [agssh.dev](https://agssh.dev/) · Apache-2.0 · Nothing is green unless proven
